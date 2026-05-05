@@ -1,0 +1,24 @@
+# Visual Studio cache and hidden files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+Debug/
+Release/
+x64/
+x86/
+build/
+
+# Compiled object files and executables
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+
+# SFML specific (optional, if you don't want to push the heavy dlls, though some prefer to)
+# *.dll
